@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luật Nhân Quả - Tội Ở Âm Phủ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0d0d0d;
+            --card-bg: #1a1a1a;
+            --text-color: #e0e0e0;
+            --accent-color: #d9534f;
+            --gold-color: #f0ad4e;
+            --border-color: #333;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 20px;
+        }
+
+        h1 {
+            color: var(--gold-color);
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .subtitle {
+            font-size: 0.95rem;
+            color: #aaa;
+        }
+
+        /* Thanh điều khiển giọng đọc */
+        .audio-control {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+
+        .btn {
+            background-color: var(--accent-color);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 1rem;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background 0.3s;
+            margin: 5px;
+        }
+
+        .btn:hover {
+            background-color: #c9302c;
+        }
+
+        .btn-stop {
+            background-color: #555;
+        }
+
+        .btn-stop:hover {
+            background-color: #333;
+        }
+
+        .section-card {
+            background: var(--card-bg);
+            border-left: 4px solid var(--gold-color);
+            border-radius: 6px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            color: var(--gold-color);
+            font-size: 1.25rem;
+            margin-bottom: 12px;
+        }
+
+        h3 {
+            color: var(--accent-color);
+            font-size: 1.05rem;
+            margin: 12px 0 6px 0;
+        }
+
+        p, ul {
+            margin-bottom: 12px;
+            font-size: 0.95rem;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        .highlight {
+            color: var(--gold-color);
+            font-weight: 600;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 15px;
+            border-top: 1px solid var(--border-color);
+            font-size: 0.85rem;
+            color: #777;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+            h1 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container" id="main-content">
+        <header>
+            <h1>Luật Nhân Quả - Tội Ở Âm Phủ</h1>
+            <p class="subtitle">Tìm hiểu về nhân quả, đạo đức và sự trừng phạt nơi cõi âm</p>
+        </header>
+
+        <!-- Trình điều khiển giọng đọc Chị Google -->
+        <div class="audio-control">
+            <p style="margin-bottom: 10px; font-weight: 500;">🔊 Trợ lý giọng đọc (Chị Google)</p>
+            <button class="btn" onclick="speakText()">Phát giọng đọc</button>
+            <button class="btn btn-stop" onclick="stopSpeech()">Dừng lại</button>
+        </div>
+
+        <div class="section-card">
+            <h2>1. Tội chửi mắng, bất hiếu với ba mẹ ruột và họ hàng bên nội/ngoại</h2>
+            <p>Trong văn hóa Á Đông, <span class="highlight">"Bách hạnh hiếu vi tiên"</span> (Trong hàng trăm đức tính, hiếu thảo đứng đầu). Việc chửi rủa, bất kính với đấng sinh thành và họ hàng huyết thống được coi là trọng tội, làm tổn hại nghiêm trọng đến gốc rễ phước báu của một con người.</p>
+            <h3>Hình phạt:</h3>
+            <ul>
+                <li>Thường bị đưa vào các tầng địa ngục chuyên trị tội bất hiếu (như Địa ngục Thiết Khoan hoặc các ngục tra tấn về tinh thần).</li>
+                <li>Linh hồn sẽ phải chứng kiến lại cảnh tượng mình đã bất kính, bị quỷ sứ trừng phạt bằng cách kìm kẹp, hoặc bị các loài mãnh thú cắn xé để trả giá cho sự vô ơn, bất hiếu.</li>
+            </ul>
+        </div>
+
+        <div class="section-card">
+            <h2>2. Tội chửi rủa ba mẹ vợ và họ hàng bên vợ</h2>
+            <p>Cha mẹ vợ cũng là bề trên, và họ hàng bên vợ là những người thân thích cần được tôn trọng. Việc xúc phạm, lăng mạ họ thể hiện sự thiếu giáo dục, tâm tính hẹp hòi, ngạo mạn và ác độc.</p>
+            <h3>Hình phạt:</h3>
+            <ul>
+                <li>Nghiệp khẩu (lời nói ác) và nghiệp ngạo mạn sẽ bị trừng phạt nghiêm khắc.</li>
+                <li>Linh hồn thường bị đưa đến <span class="highlight">Bạt Thiệt Địa Ngục</span> (Địa ngục rút lưỡi) hoặc các ngục chuyên xử lý những kẻ dùng lời lẽ cay độc để lăng mạ, vu khống người khác. Tại đây, những lời nói cay nghiệt thốt ra lúc sống sẽ quay lại hành hạ chính họ.</li>
+            </ul>
+        </div>
+
+        <div class="section-card">
+            <h2>3. Tội đánh đập vợ con, bạo hành gia đình</h2>
+            <p>Vợ con là những người ruột thịt kề cận, yếu thế và đáng lý ra phải được che chở, yêu thương. Dùng bạo lực để áp bức, hành hạ người thân là hành vi tàn nhẫn, mang tâm tính của loài ác thú.</p>
+            <h3>Hình phạt:</h3>
+            <ul>
+                <li>Phạm tội bạo lực, sát phạt người thân sẽ bị đọa vào các ngục mang tính chất trừng phạt thể xác nặng nề như <span class="highlight">Địa ngục Núi Dao, Rừng Kiếm hoặc Địa ngục Chảo Dầu</span>.</li>
+                <li>Luật nhân quả ở âm phủ áp dụng nguyên tắc <span class="highlight">"gậy ông đập lưng ông"</span>: Linh hồn sẽ phải chịu lại chính những đòn roi, nỗi đau đớn và sự hoảng sợ tột cùng mà họ từng gây ra cho vợ con lúc sinh thời.</li>
+            </ul>
+        </div>
+
+        <div class="section-card">
+            <h2>4. Tội chửi thề và đập phá đồ vật</h2>
+            <p>Thói quen chửi thề, nổi giận vô cớ và đập phá đồ đạc thể hiện tâm sân hận (nóng giận, bực bội) cực độ, làm tổn hại đến năng lượng bình yên xung quanh và gây hoảng loạn cho gia đình.</p>
+            <h3>Hình phạt:</h3>
+            <ul>
+                <li>Tội phát tiết sự tức giận bằng cách đập phá và dùng lời thô tục sẽ bị đày đọa trong các không gian ngập tràn sự cuồng nộ, lửa dữ (<span class="highlight">Hỏa tai địa ngục</span>).</li>
+                <li>Bên cạnh đó, việc phá hoại tài sản, đồ đạc do nóng giận sẽ khiến linh hồn bị đọa vào cảnh giới thiếu thốn, đói khát, luôn phải sống trong sự bứt rứt, cào xé nội tâm ở cõi ngạ quỷ hoặc địa ngục tối tăm.</li>
+            </ul>
+        </div>
+
+        <div class="section-card">
+            <h2>Ý nghĩa sâu xa của quan niệm âm phủ</h2>
+            <p>Theo triết học nhân quả, các hình phạt dưới âm phủ thực chất là sự hiện hóa của tâm thức người ta khi chết. Khi mang một tâm hồn đầy sân hận, bạo lực, bất hiếu và ác độc rời khỏi thế gian, năng lượng đó tự khắc kéo linh hồn rơi vào những cõi đau khổ tương ứng với tần số ác nghiệp mà họ đã tạo ra.</p>
+            <p>Chính vì vậy, những quan niệm này từ xưa đóng vai trò răn đe con người ta phải biết kiềm chế cảm xúc, sống hiếu thảo, biết ơn, yêu thương gia đình và giữ gìn lời ăn tiếng nói ngay từ khi còn sống.</p>
+        </div>
+
+        <div class="section-card">
+            <h2>Tổng kết</h2>
+            <p>Theo triết học nhân quả, không có bất kỳ hình phạt nào ở âm phủ là "đủ" để bù đắp cho sự tàn phá đạo đức của một kẻ bất hiếu và bạo hành gia đình. Hình phạt lớn nhất không chỉ nằm ở gươm giáo hay chảo dầu, mà là sự tiêu tan toàn bộ phước báu, khiến linh hồn rơi vào trạng thái bơ vơ, đọa đày trong bóng tối và đau khổ qua vô lượng kiếp luân hồi.</p>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 - Luật Nhân Quả & Âm Phủ |Bản Quyền Của KhangPanh68</p>
+        </footer>
+    </div>
+
+    <script>
+        // Hàm kích hoạt giọng đọc tiếng Việt (Chị Google style qua Web Speech API)
+        function speakText() {
+            if ('speechSynthesis' in window) {
+                // Dừng các đoạn đang đọc trước đó nếu có
+                window.speechSynthesis.cancel();
+
+                // Lấy toàn bộ nội dung văn bản chính cần đọc
+                const contentElement = document.getElementById('main-content');
+                const textToSpeak = contentElement.innerText.replace("🔊 Trợ lý giọng đọc (Chị Google)\nPhát giọng đọc\nDừng lại", "");
+
+                const utterance = new SpeechSynthesisUtterance(textToSpeak);
+                utterance.lang = 'vi-VN'; // Đặt ngôn ngữ tiếng Việt
+                utterance.rate = 1.0;     // Tốc độ đọc (1.0 là bình thường)
+                utterance.pitch = 1.0;    // Cao độ
+
+                window.speechSynthesis.speak(utterance);
+            } else {
+                alert("Trình duyệt của bạn không hỗ trợ tính năng đọc văn bản.");
+            }
+        }
+
+        // Hàm dừng giọng đọc
+        function stopSpeech() {
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+            }
+        }
+    </script>
+</body>
+</html>
